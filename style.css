@@ -1,0 +1,792 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* ==========================
+   PANTALLA INICIAL
+========================== */
+
+#inicio{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        180deg,
+        #87CEEB 0%,
+        #FFD6A5 100%
+    );
+
+    text-align:center;
+}
+
+.contenido-inicio{
+
+    animation:aparecer 2s ease;
+}
+
+#inicio h1{
+
+    font-size:3rem;
+    margin-bottom:20px;
+    color:white;
+
+    text-shadow:
+    0 0 10px rgba(255,255,255,.8);
+}
+
+#inicio p{
+
+    font-size:1.3rem;
+    color:white;
+    margin-bottom:30px;
+}
+
+#btnComenzar{
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+}
+
+#btnComenzar:hover{
+
+    transform:scale(1.08);
+}
+
+/* ==========================
+   TARJETA MUSICA
+========================== */
+
+.musica-card{
+
+    margin-top:30px;
+
+    background:
+    rgba(255,255,255,.25);
+
+    backdrop-filter: blur(10px);
+
+    padding:20px;
+
+    border-radius:25px;
+
+    width:320px;
+
+    margin-left:auto;
+    margin-right:auto;
+
+    color:white;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+
+    animation:
+    aparecer 2s ease;
+}
+
+.musica-card p{
+
+    line-height:1.8;
+
+    font-size:1rem;
+}
+
+#btnMusica{
+
+    margin-top:15px;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+#btnMusica:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================
+   JARDIN
+========================== */
+
+#jardin{
+
+    display:none;
+
+    width:100%;
+    height:100vh;
+
+    overflow:hidden;
+
+    position:relative;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ffb36b 0%,
+        #ffcf9f 30%,
+        #b8e994 100%
+    );
+}
+
+/* ==========================
+   SOL
+========================== */
+
+.sol{
+
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:50px;
+    right:80px;
+
+    background:#ffd54f;
+
+    box-shadow:
+    0 0 30px #ffd54f,
+    0 0 60px #ffd54f,
+    0 0 120px #ffd54f;
+
+    animation:brillar 4s infinite alternate;
+}
+
+/* ==========================
+   LUNA
+========================== */
+.luna{
+
+    width:100px;
+    height:100px;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:60px;
+    right:100px;
+
+    background:#f5f5f5;
+
+    box-shadow:
+    0 0 30px white,
+    0 0 60px white;
+
+    opacity:0;
+
+    transition:4s;
+
+    z-index:2;
+}
+
+/* ==========================
+   ESTRELLAS
+========================== */
+.estrella{
+
+    position:absolute;
+
+    color:white;
+
+    font-size:12px;
+
+    animation:
+    parpadear 2s infinite;
+}
+
+@keyframes parpadear{
+
+    0%{
+        opacity:.2;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:.2;
+    }
+}
+
+/* ==========================
+   NUBES
+========================== */
+
+.cloud{
+
+    position:absolute;
+
+    background:white;
+
+    opacity:.8;
+
+    border-radius:50px;
+}
+
+.cloud::before,
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    background:white;
+
+    border-radius:50%;
+}
+
+.cloud1{
+
+    width:180px;
+    height:60px;
+
+    top:80px;
+
+    left:-250px;
+
+    animation:moverNube 40s linear infinite;
+}
+
+.cloud1::before{
+
+    width:80px;
+    height:80px;
+
+    top:-40px;
+    left:20px;
+}
+
+.cloud1::after{
+
+    width:90px;
+    height:90px;
+
+    top:-50px;
+    right:20px;
+}
+
+.cloud2{
+
+    width:220px;
+    height:70px;
+
+    top:180px;
+
+    left:-300px;
+
+    animation:moverNube 60s linear infinite;
+}
+
+.cloud3{
+
+    width:150px;
+    height:50px;
+
+    top:280px;
+
+    left:-200px;
+
+    animation:moverNube 50s linear infinite;
+}
+
+/* ==========================
+   MENSAJE
+========================== */
+
+.mensaje{
+
+    position:absolute;
+
+    top:80px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:420px;
+
+    min-height:100px;
+
+    background:white;
+
+    border-radius:35px;
+
+    padding:25px;
+
+    text-align:center;
+
+    font-size:1.2rem;
+
+    z-index:10;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.2);
+}
+
+/* ==========================
+   SNOOPY
+========================== */
+
+.snoopy{
+
+    position:absolute;
+
+    bottom:120px;
+
+    left:-350px;
+
+    width:260px;
+
+    z-index:5;
+
+    animation:
+    entrarSnoopy 6s forwards,
+    respirar 3s ease-in-out infinite;
+}
+
+/* ==========================
+   FLORES
+========================== */
+
+.flores{
+
+    position:absolute;
+
+    bottom:50px;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:50px;
+
+    z-index:4;
+}
+
+/* ==========================
+   CESPED
+========================== */
+
+.cesped{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+    height:120px;
+
+    background:
+    linear-gradient(
+        #6ab04c,
+        #2ecc71
+    );
+}
+
+/* ==========================
+   TARJETA FINAL
+========================== */
+
+.final{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    width:500px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.3);
+
+    z-index:999;
+}
+
+.final h2{
+
+    margin-bottom:20px;
+}
+
+.final p{
+
+    margin-bottom:15px;
+}
+
+.final button{
+
+    margin-top:10px;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:25px;
+
+    cursor:pointer;
+}
+
+.oculto{
+
+    display:none;
+}
+
+/* ==========================
+   PETALOS
+========================== */
+
+.petalo{
+
+    position:absolute;
+
+    font-size:25px;
+
+    animation:
+    caerPetalo linear forwards;
+}
+
+/* ==========================
+   LUCIERNAGAS
+========================== */
+
+.luciernaga{
+
+    position:absolute;
+
+    width:8px;
+    height:8px;
+
+    border-radius:50%;
+
+    background:#fff8a6;
+
+    box-shadow:
+    0 0 10px #fff8a6,
+    0 0 20px #fff8a6;
+
+    animation:
+    flotarLuciernaga 6s infinite;
+}
+
+/* ==========================
+   ANIMACIONES
+========================== */
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes moverNube{
+
+    from{
+        left:-300px;
+    }
+
+    to{
+        left:110%;
+    }
+}
+
+@keyframes entrarSnoopy{
+
+    from{
+        left:-350px;
+    }
+
+    to{
+        left:50%;
+        transform:translateX(-50%);
+    }
+}
+
+@keyframes caerPetalo{
+
+    from{
+
+        transform:
+        translateY(-50px)
+        rotate(0deg);
+
+        opacity:1;
+    }
+
+    to{
+
+        transform:
+        translateY(110vh)
+        rotate(360deg);
+
+        opacity:.7;
+    }
+}
+
+@keyframes flotarLuciernaga{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-40px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+@keyframes brillar{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.1);
+    }
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .mensaje{
+
+        width:90%;
+        font-size:1rem;
+    }
+
+    .snoopy{
+
+        width:180px;
+    }
+
+    .final{
+
+        width:90%;
+    }
+
+    #inicio h1{
+
+        font-size:2rem;
+    }
+}
+/* ==========================
+   NUBE SECRETA
+========================== */
+
+.nube-secreta{
+
+    position:absolute;
+
+    top:25%;
+
+    left:50%;
+
+    transform:
+    translateX(-50%);
+
+    width:450px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:40px;
+
+    text-align:center;
+
+    font-size:1.1rem;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.25);
+
+    z-index:9999;
+
+    animation:
+    aparecerNube 1s ease;
+}
+
+.nube-secreta span{
+
+    display:block;
+
+    margin-top:15px;
+
+    font-size:25px;
+}
+
+@keyframes aparecerNube{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateX(-50%)
+        translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateX(-50%)
+        translateY(0);
+
+    }
+
+}
+/* ==========================
+   NOMBRE EN EL CIELO
+========================== */
+
+#nombreCielo{
+
+    position:absolute;
+
+    top: 60px;
+
+    left:75%;
+
+    transform:translateX(-50%);
+
+    color:white;
+
+    font-size:3rem;
+
+    font-weight:bold;
+
+    opacity:0;
+
+    z-index:50;
+
+    text-shadow:
+        0 0 10px white,
+        0 0 20px white,
+        0 0 40px white;
+
+    transition:4s;
+}
+@keyframes respirar{
+
+    0%{
+        transform:
+        translateX(-50%)
+        translateY(0);
+    }
+
+    50%{
+        transform:
+        translateX(-50%)
+        translateY(-8px);
+    }
+
+    100%{
+        transform:
+        translateX(-50%)
+        translateY(0);
+    }
+
+}
+/* ==========================
+   MÚSICA - ESTADO ACTIVO
+========================== */
+
+/* Botón cuando la música está activa */
+#btnMusica.activo {
+    background: #ffd54f;
+    color: #000;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 213, 79, 0.8);
+}
+
+/* Estado del jardín cuando la música está sonando */
+#jardin.musica-activa {
+    animation: ambienteMusical 4s ease-in-out infinite;
+}
+
+/* Cambios visuales suaves del ambiente */
+#jardin.musica-activa .sol {
+    filter: drop-shadow(0 0 10px #ffd54f);
+    transform: scale(1.05);
+    transition: 1s;
+}
+
+#jardin.musica-activa .cloud {
+    opacity: 0.6;
+    transition: 1s;
+}
+
+/* Micro efecto de vida */
+@keyframes ambienteMusical {
+    0% { filter: brightness(1); }
+    50% { filter: brightness(1.05); }
+    100% { filter: brightness(1); }
+}

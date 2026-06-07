@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Para Anahí 🌷</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+         PANTALLA INICIAL
+    =========================== -->
+
+    <section id="inicio">
+
+    <div class="contenido-inicio">
+
+        <h1>
+            🌷 Hola, Anahí 🌷
+        </h1>
+
+        <p>
+            Tengo algo especial para mostrarte...
+        </p>
+
+        <button id="btnComenzar">
+
+            Comenzar ✨
+
+        </button>
+
+            <div class="musica-card">
+
+                <p>
+
+                    🌷
+
+                    <br><br>
+
+                    Si lo deseas,
+                    <br>
+                    puedes ambientar el jardín
+                    <br>
+                    con música.
+
+                    <br><br>
+
+                    🎶
+
+                </p>
+
+                <button id="btnMusica">
+
+                    🌷 Ambientar el jardín con música
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         JARDÍN MÁGICO
+    =========================== -->
+
+    <section id="jardin">
+
+        <!-- Fondo Oscurecedor -->
+
+        <div class="overlay"></div>
+
+        <!-- Sol -->
+
+        <div class="sol"></div>
+
+        <!-- Luna -->
+        <div class="luna"></div>
+
+        <!-- Estrellas -->
+        <div id="estrellas"></div>
+
+        <!-- Nombre del Cielo -->
+        <div id="nombreCielo">
+            ✨ Anahí ✨
+        </div>
+
+
+        <!-- Nubes -->
+
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+
+        <!-- Brillos -->
+
+        <div id="sparkles"></div>
+
+        <!-- Luciérnagas -->
+
+        <div id="luciernagas"></div>
+
+        <!-- Pétalos -->
+
+        <div id="petalos"></div>
+
+        <!-- Mensajes -->
+
+        <div id="mensaje"
+             class="mensaje">
+
+        </div>
+
+        <!-- Snoopy -->
+
+        <img src="img/snoopy.png"
+             alt="Snoopy"
+             class="snoopy">
+
+        <!-- Jardín -->
+
+        <div class="flores">
+
+            🌷 🌸 🌷 🌼 🌷 🌹 🌷 🌺 🌷 🌸 🌷 🌹 🌷 🌺 🌷
+
+        </div>
+
+        <!-- Césped -->
+
+        <div class="cesped"></div>
+
+        <!-- Tarjeta Final -->
+
+        <div id="final"
+             class="final oculto">
+
+            <h2>
+
+                🌷 Para Anahí 🌷
+
+            </h2>
+
+            <p>
+
+                Pensé que sería bonito crear
+                un pequeño jardín especialmente
+                para ti.
+
+            </p>
+
+            <p>
+
+                Espero que este pequeño detalle
+                te haya sacado una sonrisa.
+
+            </p>
+
+            <p>
+
+                ✨
+
+            </p>
+
+            <button id="detalleSecreto">
+
+                🌷 Un último detalle
+
+            </button>
+
+            <button onclick="reiniciar()">
+
+                🔄 Ver otra vez
+
+            </button>
+
+        </div>
+        <div id="nubeSecreta" class="nube-secreta oculto">
+
+            <p>
+
+                A veces las personas llegan
+                de forma inesperada y terminan
+                haciendo los días un poco más bonitos.
+
+            </p>
+
+            <span>🌷✨</span>
+
+        </div>
+
+    </section>
+
+        <audio id="musica" loop>
+
+        <source
+        src="audio/musica.mp3"
+        type="audio/mpeg">
+
+    </audio>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
